@@ -1,0 +1,3 @@
+How to set up a paid mobile 
+Buy a high-speed filter [https://persianroid.com/](https://persianroid.com/)
+A paid filter breaker can help us eliminate all kinds of internet restrictions. And provide the necessary conditions to bypass internet filtering. Because the filtering conditions are currently such that it is not possible to bypass many restrictions with the help of free VPNs due to the severity of this filtering. In the following, we will teach you how to choose a paid filter breaker.
